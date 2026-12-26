@@ -1,0 +1,48 @@
+# Markdown documents (kept local)
+*.md
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node and Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.vercel/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Tests and builds
+coverage/
+.coverage
+htmlcov/
+dist/
+build/
+playwright-report/
+test-results/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Editor, system and local tools
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+.claude/settings.local.json
