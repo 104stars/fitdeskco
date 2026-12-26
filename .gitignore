@@ -1,5 +1,7 @@
-# Markdown documents (kept local)
+# Markdown documents stay local, except the public README and docs/
 *.md
+!/README.md
+!/docs/**/*.md
 
 # Secrets and local environment
 .env
